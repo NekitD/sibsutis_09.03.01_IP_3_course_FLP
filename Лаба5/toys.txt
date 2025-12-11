@@ -1,0 +1,11 @@
+toy(robot, cost(250)).
+toy(airplane, cost(250)).
+toy(doll, cost(100)).
+toy(service, cost(270)).
+toy(teddy, cost(165)).
+toy(_6616, cost(125)).
+toy(_6616, cost(45)).
+toy(_6616, cost(155)).
+toy(_6616, cost(345)).
+toy(GELEN, cost(345)).
+toy(5, cost(6)).

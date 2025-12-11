@@ -1,0 +1,7 @@
+:- dynamic toy/2.
+
+toy("Ball", 200).
+toy("Car", 90).
+toy("House", 100).
+toy("Horse", 50).
+toy("Doll", 150).

@@ -1,0 +1,23 @@
+:- use_module(library(readutil)), use_module(library(lists)).
+
+menu:-repeat,
+    writeln('1 - Get all records'),
+    writeln('2 - Add records'),
+    writeln('3 - Delete records'),
+    writeln('4 - Assignment request'),
+    writeln('5 - Exit'),
+    write('Input command: '),
+    read(command),
+    command < 6,
+    process(command),
+    command = 5, !.
+
+process(5).
+
+process(1):-
+    open('C:/Users/Danik/Desktop/STUDY_SIBSUTIS_DOROGIN/FaLP/Ырср5/toys.txt', read, database),
+    read_record(database),
+    close(database).
+
+read_record([]):-!.
+read_record([Head|Tail]):- write(Head), write(' '), read_record(Tail).
